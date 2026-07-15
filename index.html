@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<title>Meriam Besrour, Data Analyst</title>
+<meta name="author" content="Meriam BESROUR">
+<meta name="description" content="Portfolio of Meriam Besrour, Data Analyst at Danone. SSOT, data governance and Power BI dashboards across 40+ markets. Available for a permanent role in September 2026.">
+<meta property="og:title" content="Meriam Besrour, Data Analyst">
+<meta property="og:description" content="Data Analyst at Danone. SSOT, Power BI, data governance. Available September 2026.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<meta property="og:image" content="https://meriam-besrour.netlify.app/assets/og.png">
+<meta property="og:url" content="https://meriam-besrour.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   PALETTE — remplace ces 6 valeurs par tes couleurs exactes
+   ========================================================= */
+:root{
+  color-scheme: light only;
+  --ink:        #1A1C23;   /* texte principal / fonds sombres */
+  --ink-soft:   #6A6660;   /* texte secondaire */
+  --accent:     #A45A35;   /* terracotta */
+  --accent-2:   #A45A35;   /* même terracotta, un seul accent */
+  --paper:      #F3F1EB;   /* fond crème */
+  --band:       #E9E5DC;   /* bande de section alternée */
+  --card:       #F2F0EA;   /* fond des cartes */
+  --line:       #D7D2C8;
+  --green:      #4E9A5B;   /* pastille "Disponible" */
+  --radius: 14px;
+  --maxw: 1120px;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;background:#F3F1EB}
+body{
+  background:var(--paper);color:var(--ink);
+  font-family:var(--font-body);font-size:16px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+@media (prefers-color-scheme:dark){
+  html,body,section,.hero,footer.site{background:var(--paper)!important;color:var(--ink)!important}
+  .alt{background:var(--band)!important}
+  h1,h2,h3,h4,strong,b{color:var(--ink)!important}
+  p,li,dd,span{color:inherit}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---------- NAV ---------- */
+.nav{
+  position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font-family:var(--font-display);font-size:19px;font-weight:600;text-decoration:none;letter-spacing:-.01em}
+.nav-links{display:flex;gap:22px;list-style:none}
+.nav-links a{
+  text-decoration:none;font-size:14px;font-weight:500;color:var(--ink-soft);
+  padding:4px 0;border-bottom:1.5px solid transparent;transition:.18s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--ink);border-color:var(--accent)}
+.nav-cta{
+  text-decoration:none;font-size:14px;font-weight:600;
+  background:var(--ink);color:var(--paper);padding:9px 16px;border-radius:999px;
+}
+
+.langsw{display:flex;gap:1px;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-left:0}
+.langsw a{text-decoration:none;font-family:var(--font-mono);font-size:11px;font-weight:500;padding:6px 11px;color:var(--ink-soft);background:var(--card);letter-spacing:.05em}
+.langsw a.on{background:var(--ink);color:var(--paper)}
+.langsw a:hover:not(.on){color:var(--accent)}
+.navright{display:flex;align-items:center;gap:18px}
+@media(max-width:940px){.navright{gap:12px}.langsw{margin-left:0}}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:16px;cursor:pointer}
+@media(max-width:940px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:block}
+  .nav-links.open{
+    display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;
+    background:var(--paper);border-bottom:1px solid var(--line);padding:16px 24px;gap:14px;
+  }
+}
+
+/* ---------- SECTIONS ---------- */
+section{padding:96px 0;border-top:1px solid var(--line);background:var(--paper)}
+section:first-of-type{border-top:none}
+.eyebrow{
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:14px;
+}
+h2{font-family:var(--font-display);font-size:clamp(30px,4vw,42px);font-weight:600;letter-spacing:-.02em;line-height:1.15}
+h2 em{font-style:italic;color:var(--accent)}
+.alt{background:var(--band)}
+.alt .card,.alt .proj,.alt .post,.alt .reco,.alt .fact,.contact .card{background:var(--paper)}
+.alt .job::before,.alt .stat{background:var(--band)}
+.lede{color:var(--ink-soft);max-width:62ch;margin-top:14px;font-size:17px}
+h3{font-family:var(--font-body);font-size:19px;font-weight:600;letter-spacing:-.01em}
+
+/* ---------- HERO ---------- */
+.hero{padding:88px 0 80px;border:none;background:var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;
+  border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--card);
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px color-mix(in srgb,var(--green) 22%,transparent)}
+.hero h1{font-family:var(--font-display);font-size:clamp(42px,6.2vw,68px);font-weight:600;letter-spacing:-.03em;line-height:1.02;margin:22px 0 10px}
+.role{font-family:var(--font-display);font-style:italic;font-size:clamp(19px,2.4vw,25px);color:var(--accent);margin:0 0 18px}
+.role .at{color:var(--ink-soft);font-style:normal;font-size:.72em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--ink-soft);font-size:18px;max-width:56ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{font-family:var(--font-mono);font-size:12px;border:1px solid var(--line);border-radius:6px;padding:5px 10px;color:var(--ink-soft)}
+.btns{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{text-decoration:none;font-size:15px;font-weight:600;padding:12px 22px;border-radius:999px;transition:.18s}
+.btn-primary{background:var(--ink);color:var(--paper)}
+.btn-primary:hover{background:var(--accent)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink)}
+.portrait{
+  aspect-ratio:3/4;border-radius:var(--radius);background:var(--band);color:var(--accent);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-size:64px;font-weight:600;overflow:hidden;
+}
+.portrait img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:36px}.portrait{max-width:260px}}
+
+/* ---------- STATS ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:64px}
+.stat{background:var(--paper);padding:24px 20px}
+.stat b{display:block;font-family:var(--font-display);font-size:34px;font-weight:600;letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--ink-soft);display:block;margin-top:4px}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- ABOUT ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:36px}
+.about-grid p+p{margin-top:16px}
+.facts{display:grid;gap:12px;align-content:start}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.fact dt{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.fact dd{margin-top:6px;font-size:15px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:28px}}
+
+/* ---------- TIMELINE / EXPERIENCE ---------- */
+.timeline{margin-top:44px;border-left:1px solid var(--line);padding-left:28px;display:grid;gap:40px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-34px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 12%,transparent)}
+.job-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.job-org{font-size:14px;color:var(--ink-soft);margin-top:2px}
+.job-date{font-family:var(--font-mono);font-size:12px;color:var(--ink-soft);white-space:nowrap}
+.job ul{margin:14px 0 0 0;padding-left:18px;display:grid;gap:9px}
+.job li{font-size:15px}
+.job li::marker{color:var(--accent-2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tag{font-family:var(--font-mono);font-size:11px;background:color-mix(in srgb,var(--accent) 8%,transparent);color:var(--accent);border-radius:5px;padding:4px 8px}
+
+/* ---------- PROJECTS ---------- */
+.projects{margin-top:44px;display:grid;gap:20px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.proj>summary{
+  list-style:none;cursor:pointer;padding:24px 26px;display:flex;justify-content:space-between;
+  gap:20px;align-items:center;
+}
+.proj>summary::-webkit-details-marker{display:none}
+.proj summary:hover{background:color-mix(in srgb,var(--accent) 4%,transparent)}
+.proj-kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2);margin-bottom:6px}
+.chevron{font-size:22px;color:var(--ink-soft);transition:.2s;flex:none}
+.proj[open] .chevron{transform:rotate(45deg)}
+.proj-body{padding:0 26px 26px;border-top:1px solid var(--line);padding-top:22px}
+.block{margin-top:20px}
+.block:first-child{margin-top:0}
+.block h4{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px;font-weight:500}
+.block p,.block li{font-size:15px}
+.block ul{padding-left:18px;display:grid;gap:7px}
+.block li::marker{color:var(--accent)}
+
+/* ---------- BLOG ---------- */
+.posts{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.posts:has(> :only-child){grid-template-columns:minmax(0,520px)}
+.post{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;transition:.18s}
+.post:hover{transform:translateY(-3px);border-color:var(--accent)}
+.post .cat{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.post h3{margin-bottom:10px}
+.post p{font-size:14px;color:var(--ink-soft);flex:1}
+.post .read{margin-top:18px;font-size:13px;font-weight:600;color:var(--accent);text-decoration:none}
+@media(max-width:860px){.posts{grid-template-columns:1fr}}
+
+/* ---------- RECOS ---------- */
+.reco-track{margin-top:40px;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.reco{
+  flex:0 0 min(460px,86vw);scroll-snap-align:start;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;
+}
+.reco .quote{font-family:var(--font-display);font-size:40px;line-height:1;color:var(--accent-2)}
+.reco p{font-size:15px;margin-top:8px;flex:1}
+.reco footer{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:13px}
+.reco footer b{display:block;font-size:14px}
+.reco footer span{color:var(--ink-soft)}
+.reco-nav{display:flex;gap:10px;margin-top:18px}
+.reco-nav button{
+  width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);
+  cursor:pointer;font-size:16px;color:var(--ink);
+}
+.reco-nav button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- ACADEMICS / ACTIVITIES ---------- */
+.cards{margin-top:44px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card .when{font-family:var(--font-mono);font-size:12px;color:var(--ink-soft);margin-bottom:8px}
+.card p{font-size:14px;color:var(--ink-soft);margin-top:10px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+
+/* ---------- CONTACT ---------- */
+.contact{background:var(--band)}
+
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:40px;align-items:start}
+.book{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.book p{color:var(--ink-soft);font-size:15px;margin:8px 0 20px}
+.book .btn{background:var(--ink);color:var(--paper);display:inline-block}
+.links{display:grid;gap:2px}
+.links a{
+  display:flex;justify-content:space-between;gap:16px;padding:16px 0;
+  border-bottom:1px solid var(--line);text-decoration:none;font-size:15px;transition:.18s;
+}
+.links a:hover{padding-left:8px;color:var(--accent)}
+.links .k{font-family:var(--font-mono);font-size:12px;color:var(--ink-soft)}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:32px}}
+
+footer.site{background:var(--paper);padding:28px 0;text-align:center;font-size:13px;color:var(--ink-soft);border-top:1px solid var(--line)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#hero">Meriam<span style="color:var(--accent)">.</span></a>
+    <ul class="nav-links" id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#academics">Academics</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#reco">Recommendations</a></li>
+    </ul>
+    <div class="navright">
+      <div class="langsw"><a href="index.html" class="on">EN</a><a href="index1.html" >FR</a></div>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="hero" id="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span> Available for a permanent role from September 2026</span>
+        <h1>Meriam Besrour<span style="color:var(--accent)">.</span></h1>
+        <p class="role">Data Analyst <span class="at">at Danone, Data and Analytics Global</span></p>
+        <p>A number only means something once everyone agrees what it counts. I build the single sources of truth that make that agreement possible, and the Power BI reporting that puts them in front of the people who decide.</p>
+        <div class="hero-meta">
+          <span class="chip">Paris, Île de France</span>
+          <span class="chip">CPG, Retail, Health Nutrition</span>
+          <span class="chip">Software engineer, Master Data Science and BI</span>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="#experience">See my track record</a>
+        </div>
+      </div>
+      <div class="portrait">
+        MB
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>2 <em style="font-style:normal;color:var(--accent)">yrs</em></b><span>at Danone, Data and Analytics Global</span></div>
+      <div class="stat"><b>40<em style="font-style:normal;color:var(--accent)">+</em></b><span>markets running on the reporting I built</span></div>
+      <div class="stat"><b>10<em style="font-style:normal;color:var(--accent)">M€</em></b><span>incremental net sales projected over 5 years</span></div>
+      <div class="stat"><b>3</b><span>regions unified on one model: Europe, Asia, Americas</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="rv alt">
+  <div class="wrap">
+    <p class="eyebrow">About</p>
+    <h2>About <em>me.</em></h2>
+    <p class="lede">A software engineer who moved into analytics, which means I can read a data model in the morning and run a definition workshop with commercial teams in the afternoon.</p>
+    <div class="about-grid">
+      <div>
+        <p>I am a Data Analyst at Danone, inside the Data and Analytics Global team, while finishing a Master in Data Science and Business Intelligence at EDC Paris. My work runs on two levels. I build single sources of truth for international commercial scopes, and I make them legible in Power BI reporting that field teams actually open.</p>
+        <p>My engineering degree earns its keep every day through SQL, Python, modelling and version control. But the hard part of this job sits elsewhere. It is getting markets that share no common definition, no common tooling and no common priority to agree on one reference, and then to use it.</p>
+        <p>I work in English every day with teams across Europe, Asia and the Americas. I am looking for data work where the business impact is measurable, and where the answer has to hold up in front of people who will act on it.</p>
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt>Now</dt><dd>Data Analyst, Danone Data and Analytics Global</dd></div>
+        <div class="fact"><dt>What I build</dt><dd>Single sources of truth, business glossaries, data quality rules, Power BI reporting</dd></div>
+        <div class="fact"><dt>Stack</dt><dd>Power BI, DAX, SQL, Python, Databricks, Snowflake</dd></div>
+        <div class="fact"><dt>Languages</dt><dd>French fluent, English fluent</dd></div>
+        <div class="fact"><dt>Next</dt><dd>Permanent role in Île de France from September 2026, international scope</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="rv">
+  <div class="wrap">
+    <p class="eyebrow">Experience</p>
+    <h2>My <em>track record.</em></h2>
+    <p class="lede">From web and mobile engineering to data modelling and governance at global scale.</p>
+
+    <div class="timeline">
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Data Analyst</h3>
+            <div class="job-org">Danone, apprenticeship. Paris, France. Hybrid</div>
+          </div>
+          <div class="job-date">08/2024 to present · 2 yrs</div>
+        </div>
+        <ul>
+          <li>Built the <strong>Power BI reporting</strong> that steers medical representative performance and their engagement with healthcare professionals, live in <strong>40+ markets</strong>. Turned business needs into decision ready measures, wrote the DAX, contributed to the data model on top of 24 curated Gold layer objects, and supported data stewards on quality and governance. The business case was validated at <strong>10M€ of incremental net sales</strong> projected over 5 years, and the automation saves field teams several person days every month.</li>
+          <li>Built <strong>3 single sources of truth</strong> for <strong>Revenue Growth Management</strong>, covering Gross to Net discounts, customer promotions and sales pricing across <strong>10+ European markets</strong>. These feed Trade Terms Optimization, Trade Promotion Optimization, pricing analysis and Marketing Mix Modeling.</li>
+          <li>Contributed to a <strong>global single source of truth</strong> for field commercial performance, covering customers, visit routes, assortments and in store execution, unifying data models from Europe, Asia and the Americas. Owned requirement gathering, KPI standardisation, metadata, data quality rules and data steward support.</li>
+        </ul>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Databricks</span><span class="tag">Snowflake</span><span class="tag">Data governance</span></div>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Technical Support Engineer</h3>
+            <div class="job-org">Shipzzer. Tunis, Tunisia</div>
+          </div>
+          <div class="job-date">01/2024 to 08/2024 · 8 mos</div>
+        </div>
+        <ul>
+          <li><strong>Level 3 support</strong> on a web and mobile SaaS product, covering fault diagnosis, incident resolution and direct work with customers.</li>
+          <li>Wrote <strong>JavaScript data quality scripts</strong> that automatically flagged duplicate serial numbers, inconsistent records, back end errors and capacity overruns.</li>
+          <li>Improved data quality and consistency to close the anomalies customers reported, and to speed up display and filtering.</li>
+        </ul>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">SaaS</span><span class="tag">Data quality</span></div>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Full Stack Developer Intern</h3>
+            <div class="job-org">Nestlé Nespresso SA. Paris, France</div>
+          </div>
+          <div class="job-date">03/2023 to 09/2023 · 7 mos</div>
+        </div>
+        <ul>
+          <li>Built and shipped an <strong>internal configuration portal</strong> that let local teams manage their own parameters without going through central IT.</li>
+          <li>Instrumented usage and traceability by integrating <strong>Google Analytics 4</strong>, and wrote <strong>SQL stored procedures</strong> to improve database logging.</li>
+          <li>Secured the platform with enterprise authentication and maintained continuous delivery through <strong>CI/CD</strong> pipelines in an Agile setup.</li>
+        </ul>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Google Analytics 4</span><span class="tag">CI/CD</span><span class="tag">Agile</span></div>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Full Stack Developer Intern</h3>
+            <div class="job-org">Cemiar Technologie. Québec, Canada. Remote</div>
+          </div>
+          <div class="job-date">07/2022 to 09/2022 · 3 mos</div>
+        </div>
+        <ul>
+          <li>Built a <strong>mobile application</strong> in NativeScript and VueJS 3 that recreated a Chrome extension for the international real estate market.</li>
+          <li>Implemented back end features across several web projects using NodeJS, Hapi and Strapi, and designed UI mockups in Figma.</li>
+        </ul>
+        <div class="tags"><span class="tag">NativeScript</span><span class="tag">VueJS 3</span><span class="tag">NodeJS</span><span class="tag">Figma</span></div>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <div>
+            <h3>Web Developer Intern</h3>
+            <div class="job-org">IT Design And Technology. Tunisia. Remote</div>
+          </div>
+          <div class="job-date">07/2020 to 11/2020 · 5 mos</div>
+        </div>
+        <ul>
+          <li>Designed and shipped a <strong>data centre infrastructure monitoring site</strong> on VMware, covering performance metrics, resource tracking and alerting.</li>
+        </ul>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">PostgreSQL</span><span class="tag">VMware</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="rv alt">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2>My <em>projects.</em></h2>
+    <p class="lede">Every project starts from a business problem and ends at a decision someone can act on. Tap to open the detail.</p>
+
+    <div class="projects">
+
+      <details class="proj" open>
+        <summary>
+          <div>
+            <p class="proj-kicker">Power BI · Health nutrition</p>
+            <h3>Healthcare professional engagement reporting</h3>
+          </div>
+          <span class="chevron">+</span>
+        </summary>
+        <div class="proj-body">
+          <div class="block"><h4>Context</h4><p>Danone Specialized Nutrition runs medical representatives who meet healthcare professionals across more than 40 markets. Every market tracked that activity its own way.</p></div>
+          <div class="block"><h4>Problem</h4><p>Leadership could not compare coverage or engagement frequency between countries, and nobody could say which professionals were under served. Reporting was rebuilt by hand, market by market.</p></div>
+          <div class="block"><h4>Data</h4><p>24 objects from a curated Gold layer, covering representative activity, the healthcare professional master data, segmentation and visit planning.</p></div>
+          <div class="block"><h4>Approach</h4><p>I gathered requirements from local and global commercial teams, translated them into decision ready measures, designed the visuals, wrote the DAX, contributed to the data model and supported data stewards on quality and governance.</p></div>
+          <div class="block"><h4>What it surfaced</h4>
+            <ul>
+              <li>Engagement frequency varied widely between markets even at equivalent segment.</li>
+              <li>A share of visits was going to professionals outside the priority target.</li>
+              <li>Master data quality gaps limited some comparisons, which is exactly why the governance work mattered.</li>
+            </ul>
+          </div>
+          <div class="block"><h4>Technologies</h4><p>Power BI · DAX · Power Query · SQL · Databricks · Snowflake</p></div>
+          <div class="block"><h4>Impact</h4><p>Business case validated at 10M€ of incremental net sales projected over 5 years through sharper targeting and engagement planning. Reporting automated across 40+ markets, saving several person days every month.</p></div>
+        </div>
+      </details>
+
+      <details class="proj">
+        <summary>
+          <div>
+            <p class="proj-kicker">Governance · Commercial performance</p>
+            <h3>Global single source of truth for field force</h3>
+          </div>
+          <span class="chevron">+</span>
+        </summary>
+        <div class="proj-body">
+          <div class="block"><h4>Context</h4><p>One reference model for field commercial performance covering customers, visit routes, assortments and in store execution, across markets in Europe, Asia and the Americas.</p></div>
+          <div class="block"><h4>Problem</h4><p>Each region carried its own data model and its own definition of a visited customer or a compliant assortment. Leadership could not compare countries, and every market was funding its own tool.</p></div>
+          <div class="block"><h4>Data</h4><p>Commercial data models from several regions, built on very different practices and granularities.</p></div>
+          <div class="block"><h4>Approach</h4><p>I owned the analysis and governance side end to end. Requirement gathering with the markets, standardising definitions and KPIs, setting metadata and critical data elements, writing data quality rules, and running governance forums with data owners.</p></div>
+          <div class="block"><h4>What it surfaced</h4>
+            <ul>
+              <li>The blocker was almost never technical. It was the shared definition of a KPI.</li>
+              <li>A definition only gets adopted when the market living with it helped write it.</li>
+              <li>Documenting metadata upfront saved weeks of reconciliation downstream.</li>
+            </ul>
+          </div>
+          <div class="block"><h4>Technologies</h4><p>Databricks Unity Catalog · Snowflake · SQL · Medallion architecture · Business glossary · Data quality rules</p></div>
+          <div class="block"><h4>Impact</h4><p>One reference that lets leadership compare commercial performance across countries on the same basis, and cuts the cost of duplicated tooling per market.</p></div>
+        </div>
+      </details>
+
+      <details class="proj">
+        <summary>
+          <div>
+            <p class="proj-kicker">Governance · Revenue Growth Management</p>
+            <h3>Three single sources of truth for Revenue Growth Management</h3>
+          </div>
+          <span class="chevron">+</span>
+        </summary>
+        <div class="proj-body">
+          <div class="block"><h4>Context</h4><p>Three reference models covering trade discounts on a Gross to Net basis, customer promotions and sales pricing, across more than 10 European markets.</p></div>
+          <div class="block"><h4>Problem</h4><p>Revenue Growth Management teams had no reliable way to measure what a promotion cost or what a trade term returned, because no common basis existed between markets.</p></div>
+          <div class="block"><h4>Data</h4><p>Trade terms, promotional mechanics, sales pricing and the Gross to Net structure of the European markets.</p></div>
+          <div class="block"><h4>Approach</h4><p>Framing with Revenue Growth Management and finance teams, standardising what counts as a discount and a promotion, building and documenting the models, and putting data quality rules in place upstream of the analytical use cases.</p></div>
+          <div class="block"><h4>What it feeds</h4>
+            <ul>
+              <li>Trade Terms Optimization</li>
+              <li>Trade Promotion Optimization</li>
+              <li>Pricing analysis</li>
+              <li>Marketing Mix Modeling</li>
+            </ul>
+          </div>
+          <div class="block"><h4>Technologies</h4><p>Snowflake · SQL · Python · Dimensional modelling · Data certification</p></div>
+          <div class="block"><h4>Impact</h4><p>One certified basis feeding four families of critical use cases, instead of four extractions that disagreed with each other.</p></div>
+        </div>
+      </details>
+
+      <details class="proj">
+        <summary>
+          <div>
+            <p class="proj-kicker">Data quality · SaaS</p>
+            <h3>Automated data quality control at Shipzzer</h3>
+          </div>
+          <span class="chevron">+</span>
+        </summary>
+        <div class="proj-body">
+          <div class="block"><h4>Context</h4><p>A logistics SaaS product whose customers kept reporting display and data anomalies.</p></div>
+          <div class="block"><h4>Problem</h4><p>Anomalies were found by customers rather than by the team. Every incident landed in level 3 support with no identified root cause.</p></div>
+          <div class="block"><h4>Approach</h4><p>I wrote JavaScript data quality scripts that automatically detected duplicate serial numbers, inconsistent records, back end errors and capacity overruns.</p></div>
+          <div class="block"><h4>What it surfaced</h4>
+            <ul>
+              <li>A large share of tickets filed as display bugs were data problems upstream.</li>
+              <li>Catching an anomaly before the customer does changes the whole support relationship.</li>
+            </ul>
+          </div>
+          <div class="block"><h4>Technologies</h4><p>JavaScript · Data profiling · Level 3 support</p></div>
+          <div class="block"><h4>Impact</h4><p>Anomalies caught upstream, display and filtering performance improved, support load reduced.</p></div>
+        </div>
+      </details>
+
+      <details class="proj">
+        <summary>
+          <div>
+            <p class="proj-kicker">Full stack · Traceability</p>
+            <h3>Internal configuration portal at Nespresso</h3>
+          </div>
+          <span class="chevron">+</span>
+        </summary>
+        <div class="proj-body">
+          <div class="block"><h4>Context</h4><p>Nespresso local teams depended on central IT for every update to their configuration tables.</p></div>
+          <div class="block"><h4>Approach</h4><p>I built and shipped an internal portal that let those teams manage their own parameters. I integrated Google Analytics 4 for usage tracking, wrote SQL stored procedures to improve logging, added enterprise authentication and maintained CI/CD pipelines.</p></div>
+          <div class="block"><h4>What it surfaced</h4>
+            <ul>
+              <li>Instrumenting usage from day one tells you which features deserve to exist.</li>
+              <li>Traceability in the database is what makes a tool auditable, and therefore adoptable.</li>
+            </ul>
+          </div>
+          <div class="block"><h4>Technologies</h4><p>SQL · Google Analytics 4 · CI/CD · Agile</p></div>
+          <div class="block"><h4>Impact</h4><p>Local teams became autonomous on their own parameters, and the team gained real visibility on how the platform was used.</p></div>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<section id="activities" class="rv">
+  <div class="wrap">
+    <p class="eyebrow">Activities</p>
+    <h2>My <em>activities.</em></h2>
+    <p class="lede">Service, languages and what keeps the curiosity running.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="when">Club member</div>
+        <h3>Rotaract</h3>
+        <p>Member of Rotaract, the Rotary International network for young adults built around community service and professional exchange. It is where I work with people whose training has nothing to do with mine, on problems that have nothing to do with data, which is a useful counterweight to a career spent inside one function.</p>
+      </div>
+      <div class="card">
+        <div class="when">Ongoing</div>
+        <h3>Two languages, three regions</h3>
+        <p>French and English, both fluent. I work in English every day with teams in Europe, Asia and the Americas, and time zones are part of the job rather than an obstacle to it.</p>
+      </div>
+      <div class="card">
+        <div class="when">Outside work</div>
+        <h3>Cooking, books, guitar</h3>
+        <p>I cook, I read, and I play piano and electric guitar. I spend a lot of time digging for songs I have never heard, which is its own kind of data work if you look at it sideways. Lately I have been trying pottery, mostly to spend an hour making something with no keyboard involved.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="academics" class="rv alt">
+  <div class="wrap">
+    <p class="eyebrow">Academics</p>
+    <h2>My <em>academics.</em></h2>
+    <p class="lede">A software engineering foundation, extended into data science and business intelligence.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="when">Sep 2024 to Sep 2026</div>
+        <h3>Master Data Science and Business Intelligence</h3>
+        <p><strong>EDC Paris Business School</strong>, Paris, France</p>
+        <p>In progress, on an apprenticeship track alongside my Data Analyst role at Danone. Data modelling, machine learning, business intelligence, governance and applied statistics.</p>
+      </div>
+      <div class="card">
+        <div class="when">Sep 2018 to Sep 2023</div>
+        <h3>National Engineering Degree in Software Engineering</h3>
+        <p><strong>ESPRIT</strong>, École Supérieure Privée d'Ingénierie et de Technologie, Tunis</p>
+        <p>Five year engineering programme in computer science covering algorithms, software development, information systems and databases. This is where the SQL, the Python, the version control and the design instincts come from.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="blog" class="rv">
+  <div class="wrap">
+    <p class="eyebrow">Blog</p>
+    <h2>My <em>blog.</em></h2>
+    <p class="lede">I write a piece after each major data project. What I found, what caught my attention in the sector, and what a reader can actually take away. More coming.</p>
+    <div class="posts">
+      <article class="post">
+        <p class="cat">Data governance</p>
+        <h3>Before you ask where the data lives</h3>
+        <p>What actually blocks a global reference model across Europe, Asia and the Americas is almost never the pipeline. It is the definition of a KPI, and who gets to settle it.</p>
+        <a class="read" href="blog/blogSSOT.html">Read the article →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="reco" class="rv alt">
+  <div class="wrap">
+    <p class="eyebrow">Recommendations</p>
+    <h2>My <em>recommendations.</em></h2>
+    <p class="lede">From managers and peers at Danone and Deloitte, in their own words.</p>
+
+    <div class="reco-track" id="recoTrack">
+      <blockquote class="reco">
+        <span class="quote">“</span>
+        <p>I had the pleasure of working closely with Meriam Besrour at Danone, particularly on the SSOT build and the SSOT governance processes. Throughout this work, Meriam consistently demonstrated strong ownership, structure, and a high level of professionalism. She played an important role in governance topics and worked effectively with demanding stakeholders such as GBDOAs, navigating complex discussions with clarity, preparation, and a constructive mindset. Beyond her technical and analytical skills, Meriam stands out for her positive attitude, proactive approach, and strong willingness to learn. I am confident she will continue to add strong value in data, SSOT, governance, or analytics related roles. I highly recommend her.</p>
+        <footer><b>Orhun Özbay</b><span>Data and Analytics Global Senior Product Owner, Danone. Senior to Meriam</span></footer>
+      </blockquote>
+
+      <blockquote class="reco">
+        <span class="quote">“</span>
+        <p>I had the pleasure of working with Meriam on the field force data integration project, and I can confidently say she is one of the most dedicated and proactive professionals I have collaborated with. Her communication skills stand out immediately. She is clear, structured, thoughtful, and always manages expectations with honesty. She never once said “I can't do this”. Instead, she would take full ownership of any topic, dive deep, and find the right way forward even when the subject was new. She handled multiple cross functional teams and took the lead on the data quality process, ensuring our deliverables were aligned with governance standards.</p>
+        <footer><b>Ghadeer Elkhazragy</b><span>Data Engineering Tech Lead, Deloitte Innovation Hub. Senior to Meriam</span></footer>
+      </blockquote>
+
+      <blockquote class="reco">
+        <span class="quote">“</span>
+        <p>I supervised Meriam for a year and a half during her apprenticeship at Danone as a Data Analyst. Already trained in software development when she arrived, Meriam quickly learned how to contribute both technically and functionally, supporting the company through its transformation around data governance. Her motivation and her strong interpersonal skills let her adapt easily to new problems while continuing to learn. I recommend Meriam for her dual technical and functional skill set as much as for her soft skills.</p>
+        <footer><b>Benjamin Samuel</b><span>AI and Tech Director, Global R&amp;D, Digital Data and AI, Danone. Direct manager</span></footer>
+      </blockquote>
+
+      <blockquote class="reco">
+        <span class="quote">“</span>
+        <p>I had the pleasure of working with Meriam on several data governance and data management projects, which were both complex and highly challenging. She brought strong expertise in data management while also demonstrating outstanding stakeholder management and communication skills. Meriam has a proactive mindset, always thinking one step ahead and helping teams stay aligned and focused on solutions. Her professionalism, ownership, and collaborative spirit created real value for both the project and the organization.</p>
+        <footer><b>Xiao Wei</b><span>Senior Digital Performance Manager, Danone. Different team</span></footer>
+      </blockquote>
+
+      <blockquote class="reco">
+        <span class="quote">“</span>
+        <p>I had the pleasure of collaborating with Meriam for more than two years, and during that time she consistently demonstrated exceptional dedication and expertise. She took full ownership of her topics, proactively identified the right stakeholders, and always sought to deeply understand the real business needs behind every request. Meriam skillfully translated those needs into robust data driven solutions, managing our GitHub repositories, maintaining Snowflake pipelines, and significantly contributing to the global HCP Engagement reporting for Danone Specialized Nutrition.</p>
+        <footer><b>Anton Skoryy</b><span>Data and Analytics Global Product Owner, Danone. Senior to Meriam</span></footer>
+      </blockquote>
+    </div>
+
+    <div class="reco-nav">
+      <button id="recoPrev" aria-label="Previous recommendation">‹</button>
+      <button id="recoNext" aria-label="Next recommendation">›</button>
+    </div>
+    <p style="margin-top:18px"><a href="https://www.linkedin.com/in/meriam-besrour-7281b8216/details/recommendations/" style="font-size:14px;font-weight:600;color:var(--accent)">See all recommendations on LinkedIn →</a></p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's <em>talk.</em></h2>
+    <p class="lede">Available for a permanent role in Île de France from September 2026. Open to Data Analyst, Analytics Engineer and data governance positions.</p>
+    <div class="contact-grid">
+      <div class="book">
+        <h3 style="font-size:22px">Book 30 minutes</h3>
+        <p>Pick a slot that works for you and we can talk through the role and my profile.</p>
+        <a class="btn" href="https://calendly.com/meriam-besrour/30min" target="_blank" rel="noopener">Book a slot</a>
+      </div>
+      <div class="links">
+        <a href="mailto:bessrour.maryem19@gmail.com"><span class="k">Email</span><span>bessrour.maryem19@gmail.com</span></a>
+        <a href="https://www.linkedin.com/in/meriam-besrour-7281b8216/" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span>meriam besrour</span></a>
+        <a href="https://github.com/MaryemBess" target="_blank" rel="noopener"><span class="k">GitHub</span><span>MaryemBess</span></a>
+        <a href="#hero"><span class="k">Location</span><span>Paris, Île de France</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">© 2026 Meriam Besrour. Personal portfolio</footer>
+
+<script>
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>{
+  const open=menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded',open);
+});
+menu.addEventListener('click',e=>{if(e.target.tagName==='A')menu.classList.remove('open')});
+
+const track=document.getElementById('recoTrack');
+const step=()=>Math.min(480,track.clientWidth*.9);
+document.getElementById('recoPrev').onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});
+document.getElementById('recoNext').onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
